@@ -1,0 +1,6 @@
+*.java
+*.py
+!first.java
+!one.py
+*.js
+*.txt
